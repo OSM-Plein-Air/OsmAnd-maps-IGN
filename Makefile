@@ -12,3 +12,6 @@ all:
 	sqlite3 "IGN Orthophotos 1980-1995.sqlitedb" < IGN-orthophotos-1980-1995.txt
 	sqlite3 "IGN Drones.sqlitedb" < IGN-drones.txt
 	sqlite3 "IGN Scan OACI.sqlitedb" < IGN-scan-oaci.txt
+	sqlite3 "IGN LiDAR HD MNS.sqlitedb" < IGN-lidar-hd-mns.txt
+	sqlite3 "IGN LiDAR HD MNT.sqlitedb" < IGN-lidar-hd-mnt.txt
+	sqlite3 "IGN Plan HD.sqlitedb" < IGN-plan-hd.txt
